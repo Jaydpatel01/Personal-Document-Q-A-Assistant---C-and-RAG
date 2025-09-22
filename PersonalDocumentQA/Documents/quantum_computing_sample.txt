@@ -1,0 +1,42 @@
+# Sample PDF Content for Testing
+
+This is a sample text document that can be used to create a PDF for testing the PDF processing functionality of the Personal Document Q&A Assistant.
+
+## Quantum Computing
+
+Quantum computing is a type of computation that harnesses the strange behavior of quantum mechanics to process information in fundamentally new ways. Unlike classical computers that use bits (0s and 1s), quantum computers use quantum bits or "qubits."
+
+### Key Concepts
+
+**Superposition**: Qubits can exist in multiple states simultaneously, unlike classical bits that are either 0 or 1.
+
+**Entanglement**: Quantum particles can be correlated in such a way that the quantum state of each particle cannot be described independently.
+
+**Quantum Interference**: Quantum algorithms use interference to amplify correct answers and cancel out wrong ones.
+
+### Applications
+
+Quantum computing has potential applications in:
+
+- Cryptography and security
+- Drug discovery and molecular modeling
+- Financial modeling and optimization
+- Artificial intelligence and machine learning
+- Climate modeling and weather prediction
+
+### Current Challenges
+
+Despite its promise, quantum computing faces several challenges:
+
+- Quantum decoherence: Qubits are extremely fragile and lose their quantum properties quickly
+- Error rates: Current quantum computers have high error rates
+- Limited scalability: Building large-scale quantum computers is technically challenging
+- Cost and complexity: Quantum computers require extremely controlled environments
+
+### The Future
+
+Major technology companies and research institutions are investing heavily in quantum computing research. While practical quantum computers for general use are still years away, the field continues to advance rapidly.
+
+Quantum supremacy - the point where quantum computers can solve problems that classical computers cannot - has been demonstrated for specific, narrow problems. The next major milestone is achieving quantum advantage for practical, real-world applications.
+
+This technology represents one of the most exciting frontiers in computing and could revolutionize many fields of science and technology.
