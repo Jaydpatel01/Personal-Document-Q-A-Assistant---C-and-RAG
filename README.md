@@ -20,16 +20,26 @@ A simple C# console application that implements Retrieval-Augmented Generation (
 
 ### Installation
 
-1. Clone or download the project
-2. Navigate to the project directory
-3. Restore dependencies:
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/personal-document-qa-assistant.git
+   cd personal-document-qa-assistant
+   ```
+
+2. **Restore dependencies**:
    ```bash
    dotnet restore
    ```
 
 ### Configuration
 
-1. **OpenAI API Key** (Optional):
+1. **Set up configuration file**:
+   - Copy `appsettings.example.json` to `appsettings.json`:
+     ```bash
+     cp appsettings.example.json appsettings.json
+     ```
+
+2. **OpenAI API Key** (Optional):
    - Open `appsettings.json`
    - Add your OpenAI API key:
      ```json
@@ -120,6 +130,18 @@ You can add your own documents to the `Documents/` folder or load them from any 
 - Vector storage is in-memory only (data is lost when application closes)
 - Simple local embeddings are basic and may not work well for complex queries
 - Without OpenAI, answer generation is limited to text extraction
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature-name`
+3. Make your changes and commit: `git commit -m "Add feature"`
+4. Push to the branch: `git push origin feature-name`
+5. Submit a pull request
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
 
 ## Future Enhancements
 
